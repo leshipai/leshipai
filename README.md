@@ -1,5 +1,7 @@
 <img src="anime_transparent.gif" width="200" alt="Dancing anime character" align="right">
 
-#### Leshipai
-I do security research and threat hunting.<br>
-I have a few attributed [CVEs](https://github.com/leshipai/CVEs)
+#### CVEs
+1. [Authorization Bypass in Apostrophe CMS](https://github.com/apostrophecms/apostrophe/security/advisories/GHSA-f74v-rxwx-7vv9)
+
+#### Tools
+1. [Xporter](https://github.com/leshipai/xporter) - A Twitter Socmint attribution tool
