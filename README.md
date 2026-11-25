@@ -1,9 +1,6 @@
 <img src="anime_transparent.gif" width="200" alt="Dancing anime character" align="right">
 
-#### About
-Basili Leshipai <br>
-3rd year <br>
-[Blog](https://blog.leshipai.dev) <br>
+I write at [blog](https://blog.leshipai.dev) sometime
 
 #### CVEs
 1. [Authorization Bypass in Apostrophe CMS](https://github.com/apostrophecms/apostrophe/security/advisories/GHSA-f74v-rxwx-7vv9)
