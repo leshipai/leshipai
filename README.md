@@ -1,6 +1,6 @@
 <img src="anime_transparent.gif" width="200" alt="Dancing anime character" align="right">
 
-Web security • Digital forensics • Threat hunting
+Web security • Digital forensics • Threat hunting<br>
 Writing at [blog](https://blog.leshipai.dev)
 
 #### CVEs
