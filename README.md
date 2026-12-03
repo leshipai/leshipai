@@ -7,9 +7,3 @@ Learning security research , digital forensics and threat hunting and try to wri
 
 #### Tools
 1. [Xporter](https://github.com/leshipai/xporter) - A Twitter Socmint attribution tool
-
-#### Contacts 
-
-[Discord](https://discord.com/users/1441087797585772564)<br>
-[X](https://x.com/leshipai)<br>
-[LinkedIn](https://linkedin.com/in/leshipai)<br>
